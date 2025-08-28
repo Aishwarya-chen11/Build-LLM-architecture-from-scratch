@@ -2,6 +2,8 @@
 
 A portfolio project that implements the core building blocks of a GPT-style Large Language Model **from first principles**: tokenizer → input/target creation → dataloader → token & positional embeddings → (causal) multi-head self-attention → feed-forward with GELU → residuals + LayerNorm → decoding (temperature / top-k) → loss & perplexity → loading **GPT-2 (124M)** weights for validation.
 
+[Open Colab Notebook](https://github.com/Aishwarya-chen11/Build-LLM-architecture-from-scratch/blob/main/Building_LLM_from_Scratch.ipynb)
+
 ---
 
 ## Overview
@@ -39,7 +41,7 @@ This project is designed to **show a recruiter that you understand the fundament
 
 ---
 
-## Walk through the Table of Contents in the Google Collab notebook to understand more about the built architechture
+## Walk through the Table of Contents in the [Open Colab Notebook](https://github.com/Aishwarya-chen11/Build-LLM-architecture-from-scratch/blob/main/Building_LLM_from_Scratch.ipynb) to understand more about the built architechture
 
 ### TOKENISATION
 This section converts raw text into a clean sequence of tokens and IDs. It begins with a straightforward regex-based tokenizer, explores choices like preserving punctuation/whitespace as standalone tokens, and builds a reversible vocabulary so `encode(text)` and `decode(ids)` round-trip coherently. You’ll also see the intuition behind BPE-style merging to reduce fragmentation of rare words into more meaningful subwords. The goal is a compact, consistent “alphabet” the model can learn from.
